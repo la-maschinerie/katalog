@@ -1,0 +1,152 @@
+{
+  "publisher": {
+    "name": "La Maschinerie",
+    "legal_entity": "Edgar Roth Solutions",
+    "address": "Rosenweg 3, 74858 Aglasterhausen, Germany",
+    "vat_id": "DE464172764",
+    "website": "https://la-maschinerie.de",
+    "contact": "social@la-maschinerie.de",
+    "github": "https://github.com/la-maschinerie"
+  },
+  "updated": "2026-12-01",
+  "offers": [
+    {
+      "id": "vier-formate-screenshot",
+      "name": "4-Viewport Screenshot",
+      "summary": "Enter a URL, get four screenshots: mobile 390x844, tablet 768x1024, desktop 1440x900 and wide 1728x1117. Flags sideways overflow for each size. You only pay for complete checks.",
+      "kind": "hosted-actor",
+      "platforms": [
+        {
+          "name": "Apify",
+          "url": "https://apify.com/lamaschinerie/vier-formate-screenshot",
+          "api": "https://api.apify.com/v2/acts/lamaschinerie~vier-formate-screenshot"
+        }
+      ],
+      "price": {
+        "amount": 0.02,
+        "currency": "USD",
+        "unit": "successful check",
+        "note": "Failed runs are not charged. Price since 2026-12-01, before 0.05."
+      },
+      "status": "live",
+      "live_since": "2026-11-25",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/vier-formate-screenshot"
+    },
+    {
+      "id": "cra-rule-check-mcp",
+      "name": "EU Cyber Resilience Act (CRA) Rule Check · MCP",
+      "summary": "Rule-based CRA pre-check for AI agents: scope, product class and missing vulnerability-handling evidence, each with its article. No language model: same answers, same result. Not legal advice.",
+      "kind": "hosted-actor",
+      "platforms": [
+        {
+          "name": "Apify",
+          "url": "https://apify.com/lamaschinerie/cra-rule-check-mcp",
+          "api": "https://api.apify.com/v2/acts/lamaschinerie~cra-rule-check-mcp"
+        }
+      ],
+      "price": {
+        "amount": 0.1,
+        "currency": "USD",
+        "unit": "assessment"
+      },
+      "status": "live",
+      "live_since": "2026-11-25",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/cra-rule-check-mcp"
+    },
+    {
+      "id": "branded-slide-video-maker",
+      "name": "Branded Slide Video Maker",
+      "summary": "Turn your slide texts and brand colours into a short MP4 for Reels, Shorts and TikTok. No AI, no login, no extra keys needed.",
+      "kind": "hosted-actor",
+      "platforms": [
+        {
+          "name": "Apify",
+          "url": "https://apify.com/lamaschinerie/branded-slide-video-maker",
+          "api": "https://api.apify.com/v2/acts/lamaschinerie~branded-slide-video-maker"
+        }
+      ],
+      "price": {
+        "amount": 0.1,
+        "currency": "USD",
+        "unit": "rendered video"
+      },
+      "status": "live",
+      "live_since": "2026-11-26",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/branded-slide-video-maker"
+    },
+    {
+      "id": "brand-web-design-rules",
+      "name": "Brand Web Design Rules for AI Assistants",
+      "summary": "Fixed design rules for websites and apps so your AI builds every brand cleanly and consistently. Includes a release checklist and 3 before/after examples.",
+      "kind": "agent-skill",
+      "platforms": [
+        {
+          "name": "Agensi",
+          "url": "https://www.agensi.io/skills/brand-web-design-rules-for-ai-assistants"
+        }
+      ],
+      "price": {
+        "amount": 8.29,
+        "currency": "USD",
+        "unit": "one-time purchase"
+      },
+      "status": "live",
+      "live_since": "2026-11-26",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/brand-web-design-rules"
+    },
+    {
+      "id": "scrollfilmstage",
+      "name": "ScrollFilmStage for Framer",
+      "summary": "A Framer code component that plays a video or image sequence frame by frame while the visitor scrolls, with real HTML hotspots on the objects in the film.",
+      "kind": "download",
+      "platforms": [
+        {
+          "name": "Polar",
+          "url": "https://buy.polar.sh/polar_cl_VDQC7pl36DWoZAbrhLNMlhD06yNB5qrytxj0R3j66Kt"
+        },
+        {
+          "name": "Demo",
+          "url": "https://personal-humans-316580.framer.app"
+        }
+      ],
+      "price": {
+        "amount": 15,
+        "currency": "USD",
+        "unit": "one-time purchase"
+      },
+      "status": "checkout in review",
+      "package": {
+        "file": "ScrollFilmStage.zip",
+        "sha256": "5107791cdac893f0991d84eb2cdcdfca99ae6f60d0e56351b06a6a4085d8ec9a",
+        "contents": [
+          "ScrollFilmStage.tsx",
+          "README.md",
+          "LICENSE.txt"
+        ]
+      },
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/scrollfilmstage"
+    },
+    {
+      "id": "vergabesignale",
+      "name": "EU Tender Signals",
+      "summary": "Latest EU tenders (TED) on SBOM, vulnerability disclosure and the Cyber Resilience Act, as JSON, paid per call over x402.",
+      "kind": "paid-endpoint",
+      "platforms": [
+        {
+          "name": "x402 endpoint",
+          "url": "https://vergabe.la-maschinerie.de/signals"
+        }
+      ],
+      "price": {
+        "amount": 0.02,
+        "currency": "USDC",
+        "unit": "call",
+        "network": "Base",
+        "protocol": "x402 v2"
+      },
+      "status": "live",
+      "live_since": "2026-11-26",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/vergabesignale"
+    }
+  ]
+}
