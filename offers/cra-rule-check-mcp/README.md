@@ -11,5 +11,8 @@ Rule-based CRA pre-check for AI agents: scope, product class and missing vulnera
 ## Status
 live since 2026-11-25
 
+## Example
+See [EXAMPLE.md](EXAMPLE.md).
+
 ## Test record
 See [TESTS.md](TESTS.md).

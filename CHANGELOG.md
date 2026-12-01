@@ -1,0 +1,21 @@
+# Changelog
+
+Changes to our offers and to this catalog. Newest first.
+
+## 2026-12-01
+- Catalog published on GitHub: one folder per offer, `catalog.json`, `SECURITY.md`, `DISCOVERY.md`.
+- Every offer folder now has an `EXAMPLE.md` with a real input and the shape of the result.
+- 4-Viewport Screenshot: price lowered from $0.05 to $0.02 per successful check.
+- ScrollFilmStage: checkout set up on Polar, store review not finished yet.
+
+## 2026-11-27
+- ScrollFilmStage for Framer: demo page published.
+
+## 2026-11-26
+- Branded Slide Video Maker live on Apify ($0.10 per video).
+- Brand Web Design Rules live on Agensi ($8.29 one-time).
+- EU Tender Signals live as an x402 endpoint (0.02 USDC per call on Base).
+
+## 2026-11-25
+- 4-Viewport Screenshot live on Apify ($0.05 per successful check).
+- CRA Rule Check (MCP) live on Apify ($0.10 per assessment).

@@ -11,5 +11,8 @@ Latest EU tenders (TED) on SBOM, vulnerability disclosure and the Cyber Resilien
 ## Status
 live since 2026-11-26
 
+## Example
+See [EXAMPLE.md](EXAMPLE.md).
+
 ## Test record
 See [TESTS.md](TESTS.md).

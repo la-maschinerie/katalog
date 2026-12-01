@@ -11,5 +11,8 @@ Enter a URL, get four screenshots: mobile 390x844, tablet 768x1024, desktop 1440
 ## Status
 live since 2026-11-25
 
+## Example
+See [EXAMPLE.md](EXAMPLE.md).
+
 ## Test record
 See [TESTS.md](TESTS.md).

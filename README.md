@@ -3,14 +3,15 @@
 Everything La Maschinerie offers, in one place: what each offer does, where to get it, what it costs and how it was tested.
 
 - **Machine-readable:** [`catalog.json`](catalog.json), the single source for names, prices, versions and checksums.
-- **One folder per offer:** [`offers/`](offers), each with a README and a test record (`TESTS.md`).
+- **One folder per offer:** [`offers/`](offers), each with a README, an example (`EXAMPLE.md`) and a test record (`TESTS.md`).
+- **What changed:** [`CHANGELOG.md`](CHANGELOG.md).
 - **Publisher:** Edgar Roth Solutions, Rosenweg 3, 74858 Aglasterhausen, Germany · [la-maschinerie.de](https://la-maschinerie.de) · social@la-maschinerie.de
 
 ## Rules we keep
 1. Only facts. Prices, dates and test results are written down as they happened.
-2. Every listing links back to its folder here, and every folder links to its listing.
+2. Every folder here links to its listing. Links from the listings back to this catalog are being added.
 3. A status only says "live" when the listing answers today.
-4. Paid downloads carry a SHA-256 checksum, so you can check that you got exactly this package.
+4. Files sold through our own checkout carry a SHA-256 checksum, so you can check that you got exactly this package.
 
 ## Offers
 | Offer | Status | Price |

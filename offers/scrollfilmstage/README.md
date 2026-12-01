@@ -19,5 +19,8 @@ checkout in review
 
 Check after download: `sha256sum ScrollFilmStage.zip`
 
+## Example
+See [EXAMPLE.md](EXAMPLE.md).
+
 ## Test record
 See [TESTS.md](TESTS.md).

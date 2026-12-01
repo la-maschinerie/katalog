@@ -11,5 +11,8 @@ Turn your slide texts and brand colours into a short MP4 for Reels, Shorts and T
 ## Status
 live since 2026-11-26
 
+## Example
+See [EXAMPLE.md](EXAMPLE.md).
+
 ## Test record
 See [TESTS.md](TESTS.md).
