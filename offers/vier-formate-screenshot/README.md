@@ -1,0 +1,15 @@
+# 4-Viewport Screenshot
+
+Enter a URL, get four screenshots: mobile 390x844, tablet 768x1024, desktop 1440x900 and wide 1728x1117. Flags sideways overflow for each size. You only pay for complete checks.
+
+## Where
+- Apify: https://apify.com/lamaschinerie/vier-formate-screenshot
+
+## Price
+0.02 USD per successful check. Failed runs are not charged. Price since 2026-12-01, before 0.05.
+
+## Status
+live since 2026-11-25
+
+## Test record
+See [TESTS.md](TESTS.md).
