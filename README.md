@@ -1,0 +1,23 @@
+# La Maschinerie catalog
+
+Everything La Maschinerie offers, in one place: what each offer does, where to get it, what it costs and how it was tested.
+
+- **Machine-readable:** [`catalog.json`](catalog.json), the single source for names, prices, versions and checksums.
+- **One folder per offer:** [`offers/`](offers), each with a README and a test record (`TESTS.md`).
+- **Publisher:** Edgar Roth Solutions, Rosenweg 3, 74858 Aglasterhausen, Germany · [la-maschinerie.de](https://la-maschinerie.de) · social@la-maschinerie.de
+
+## Rules we keep
+1. Only facts. Prices, dates and test results are written down as they happened.
+2. Every listing links back to its folder here, and every folder links to its listing.
+3. A status only says "live" when the listing answers today.
+4. Paid downloads carry a SHA-256 checksum, so you can check that you got exactly this package.
+
+## Offers
+| Offer | Status | Price |
+|---|---|---|
+| [4-Viewport Screenshot](offers/vier-formate-screenshot) | live | $0.02 per successful check |
+| [CRA Rule Check (MCP)](offers/cra-rule-check-mcp) | live | $0.10 per assessment |
+| [Branded Slide Video Maker](offers/branded-slide-video-maker) | live | $0.10 per video |
+| [Brand Web Design Rules](offers/brand-web-design-rules) | live | $8.29 one-time |
+| [ScrollFilmStage for Framer](offers/scrollfilmstage) | checkout in review | $15 one-time |
+| [EU Tender Signals (x402)](offers/vergabesignale) | live | 0.02 USDC per call |
