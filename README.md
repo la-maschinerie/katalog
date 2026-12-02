@@ -10,7 +10,7 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 
 ## Rules we keep
 1. Only facts. Prices, dates and test results are written down as they happened.
-2. Every folder here links to its listing. Links from the listings back to this catalog are being added.
+2. Every folder here links to its listing. The three Apify listings link back to their folder here. Agensi does not allow links to other websites, so its listing has no link back.
 3. A status only says "live" when the listing answers today.
 4. Files sold through our own checkout carry a SHA-256 checksum, so you can check that you got exactly this package.
 
