@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "La Maschinerie Catalog",
+  "description": "How to call La Maschinerie's hosted offers from code: a 4-viewport website screenshot check and an EU Cyber Resilience Act rule check (also as MCP server) on Apify, a branded slide video renderer, and an x402 pay-per-call endpoint for EU tender notices. Inputs, outputs, prices and examples.",
+  "folders": ["docs", "offers"],
+  "excludeFiles": ["CHANGELOG.md", "DISCOVERY.md", "TESTS.md", "LICENSE.md"],
+  "rules": [
+    "Read the Apify token from the APIFY_TOKEN environment variable; never hard-code it.",
+    "Check that the 4-Viewport Screenshot result has erfolgreich set to true before using the images.",
+    "Call cra_get_questions before cra_assess, and show the decisionTrace with its articles to the user. The CRA result is not legal advice.",
+    "For EU Tender Signals, link the user to notice_url; only the notice in the Official Journal is authentic."
+  ]
+}

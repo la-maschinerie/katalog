@@ -2,6 +2,10 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-02
+- New `docs/` folder: guides for developers and coding agents on how to call each hosted offer from code (HTTP, JavaScript, Python, MCP, x402).
+- `context7.json` added, so the guides can be indexed by Context7.
+
 ## 2026-12-01
 - Catalog published on GitHub: one folder per offer, `catalog.json`, `SECURITY.md`, `DISCOVERY.md`.
 - Every offer folder now has an `EXAMPLE.md` with a real input and the shape of the result.

@@ -3,6 +3,7 @@
 Everything La Maschinerie offers, in one place: what each offer does, where to get it, what it costs and how it was tested.
 
 - **Machine-readable:** [`catalog.json`](catalog.json), the single source for names, prices, versions and checksums.
+- **Guides for developers and coding agents:** [`docs/`](docs), starting with [getting started](docs/getting-started.md): how to call each offer from code, with inputs, outputs and examples.
 - **One folder per offer:** [`offers/`](offers), each with a README, an example (`EXAMPLE.md`) and a test record (`TESTS.md`).
 - **What changed:** [`CHANGELOG.md`](CHANGELOG.md).
 - **Publisher:** Edgar Roth Solutions, Rosenweg 3, 74858 Aglasterhausen, Germany · [la-maschinerie.de](https://la-maschinerie.de) · social@la-maschinerie.de
