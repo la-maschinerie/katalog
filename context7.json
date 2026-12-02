@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/la-maschinerie/katalog",
+  "public_key": "pk_6xFWEIt8MrmJWHR08IAbu",
   "projectTitle": "La Maschinerie Catalog",
   "description": "How to call La Maschinerie's hosted offers from code: a 4-viewport website screenshot check and an EU Cyber Resilience Act rule check (also as MCP server) on Apify, a branded slide video renderer, and an x402 pay-per-call endpoint for EU tender notices. Inputs, outputs, prices and examples.",
   "folders": ["docs", "offers"],
