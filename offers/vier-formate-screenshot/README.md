@@ -4,6 +4,7 @@ Enter a URL, get four screenshots: mobile 390x844, tablet 768x1024, desktop 1440
 
 ## Where
 - Apify: https://apify.com/lamaschinerie/vier-formate-screenshot
+- GitHub Action (Marketplace): https://github.com/marketplace/actions/4-viewport-screenshot-check, runs the check on every pull request with your own Apify token. Source: https://github.com/la-maschinerie/viewport-screenshot-action
 
 ## Price
 0.02 USD per successful check. Failed runs are not charged. Price since 2026-12-01, before 0.05.

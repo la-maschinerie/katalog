@@ -8,7 +8,7 @@
     "contact": "social@la-maschinerie.de",
     "github": "https://github.com/la-maschinerie"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "offers": [
     {
       "id": "vier-formate-screenshot",
@@ -20,6 +20,12 @@
           "name": "Apify",
           "url": "https://apify.com/lamaschinerie/vier-formate-screenshot",
           "api": "https://api.apify.com/v2/acts/lamaschinerie~vier-formate-screenshot"
+        },
+        {
+          "name": "GitHub Marketplace",
+          "url": "https://github.com/marketplace/actions/4-viewport-screenshot-check",
+          "source": "https://github.com/la-maschinerie/viewport-screenshot-action",
+          "usage": "la-maschinerie/viewport-screenshot-action@v1"
         }
       ],
       "price": {
