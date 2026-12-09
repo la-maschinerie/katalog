@@ -2,6 +2,9 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-09
+- 4-Viewport Screenshot: new skill for coding agents in `skills/four-viewport-screenshot`, install with `npx skills add la-maschinerie/katalog --skill four-viewport-screenshot`. The agent asks before every paid run and uses your own Apify account.
+
 ## 2026-12-02
 - New `docs/` folder: guides for developers and coding agents on how to call each hosted offer from code (HTTP, JavaScript, Python, MCP, x402).
 - `context7.json` added, so the guides can be indexed by Context7.
@@ -23,3 +26,4 @@ Changes to our offers and to this catalog. Newest first.
 ## 2026-11-25
 - 4-Viewport Screenshot live on Apify ($0.05 per successful check).
 - CRA Rule Check (MCP) live on Apify ($0.10 per assessment).
+

@@ -4,6 +4,7 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 
 - **Machine-readable:** [`catalog.json`](catalog.json), the single source for names, prices, versions and checksums.
 - **Guides for developers and coding agents:** [`docs/`](docs), starting with [getting started](docs/getting-started.md): how to call each offer from code, with inputs, outputs and examples.
+- **Skills for coding agents:** [`skills/`](skills). Install with `npx skills add la-maschinerie/katalog`.
 - **One folder per offer:** [`offers/`](offers), each with a README, an example (`EXAMPLE.md`) and a test record (`TESTS.md`).
 - **What changed:** [`CHANGELOG.md`](CHANGELOG.md).
 - **Publisher:** Edgar Roth Solutions, Rosenweg 3, 74858 Aglasterhausen, Germany · [la-maschinerie.de](https://la-maschinerie.de) · social@la-maschinerie.de
@@ -23,3 +24,4 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 | [Brand Web Design Rules](offers/brand-web-design-rules) | live | $8.29 one-time |
 | [ScrollFilmStage for Framer](offers/scrollfilmstage) | checkout in review | $15 one-time |
 | [EU Tender Signals (x402)](offers/vergabesignale) | live | 0.02 USDC per call |
+
