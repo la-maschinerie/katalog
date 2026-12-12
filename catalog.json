@@ -8,7 +8,7 @@
     "contact": "social@la-maschinerie.de",
     "github": "https://github.com/la-maschinerie"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "offers": [
     {
       "id": "vier-formate-screenshot",
@@ -153,6 +153,27 @@
       "status": "live",
       "live_since": "2026-11-26",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/vergabesignale"
+    },
+    {
+      "id": "eu-ai-job-router",
+      "name": "EU AI Act & GDPR LLM Router with AI Cost Check",
+      "summary": "Before any AI job: plain code, your own GPU, an EU API, a non-EU API, or block? Fixed JSON verdict with GDPR and EU AI Act articles and cost per route. No language model: same input, same verdict. Not legal advice.",
+      "kind": "hosted-actor",
+      "platforms": [
+        {
+          "name": "Apify",
+          "url": "https://apify.com/lamaschinerie/eu-ai-job-router",
+          "api": "https://api.apify.com/v2/acts/lamaschinerie~eu-ai-job-router"
+        }
+      ],
+      "price": {
+        "amount": 0.02,
+        "currency": "USD",
+        "unit": "decision"
+      },
+      "status": "live",
+      "live_since": "2026-12-12",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/eu-ai-job-router"
     }
   ]
 }

@@ -2,6 +2,9 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-12
+- New offer: EU AI Act & GDPR LLM Router with AI Cost Check on Apify, $0.02 per decision. Article references checked against EUR-Lex on 2026-12-12.
+
 ## 2026-12-09
 - 4-Viewport Screenshot: new skill for coding agents in `skills/four-viewport-screenshot`, install with `npx skills add la-maschinerie/katalog --skill four-viewport-screenshot`. The agent asks before every paid run and uses your own Apify account.
 
