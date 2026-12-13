@@ -2,6 +2,9 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-13
+- New offer: EU Cyber Resilience Act (CRA) Pre-Check as a paid MCP server, 0.02 USDC per tool call over x402 on Base. Listing in the PaidMCP directory requested.
+
 ## 2026-12-12
 - New offer: EU AI Act & GDPR LLM Router with AI Cost Check on Apify, $0.02 per decision. Article references checked against EUR-Lex on 2026-12-12.
 

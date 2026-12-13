@@ -8,7 +8,7 @@
     "contact": "social@la-maschinerie.de",
     "github": "https://github.com/la-maschinerie"
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "offers": [
     {
       "id": "vier-formate-screenshot",
@@ -174,6 +174,28 @@
       "status": "live",
       "live_since": "2026-12-12",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/eu-ai-job-router"
+    },
+    {
+      "id": "eu-cra-precheck",
+      "name": "EU Cyber Resilience Act (CRA) Pre-Check · paid MCP",
+      "summary": "Paid MCP server for agents: CRA scope and product class (default, important I/II, critical) from eight answers, with the article behind each step. No language model: same answers, same result. Invalid input is never charged. Not legal advice.",
+      "kind": "paid-endpoint",
+      "platforms": [
+        {
+          "name": "MCP endpoint (x402)",
+          "url": "https://eu-check.la-maschinerie.de/mcp"
+        }
+      ],
+      "price": {
+        "amount": 0.02,
+        "currency": "USDC",
+        "unit": "tool call",
+        "network": "Base",
+        "protocol": "x402 v2"
+      },
+      "status": "live",
+      "live_since": "2026-12-13",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/eu-cra-precheck"
     }
   ]
 }
