@@ -6,7 +6,7 @@ Fixed rules, no AI model: the same answers always give the same result. A pre-ch
 
 ## Where
 - MCP endpoint: `https://eu-check.la-maschinerie.de/mcp` (streamable HTTP, JSON answers, no session)
-- PaidMCP directory: listing requested (pull request to paidmcp/directory)
+- PaidMCP directory: listing requested ([pull request #87](https://github.com/paidmcp/directory/pull/87)), waiting for review
 
 ## Price
 0.02 USDC per `tools/call`, on Base (eip155:8453), paid over x402 v2. No account, no API key.
