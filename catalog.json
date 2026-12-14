@@ -230,6 +230,35 @@
       "status": "live",
       "live_since": "2026-12-14",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/viewport-qa"
+    },
+    {
+      "id": "cra-check-action",
+      "name": "CRA Check: EU Cyber Resilience Act scope and evidence · GitHub Action",
+      "summary": "GitHub Action: checks .cra-profile.json on every release against fixed EU Cyber Resilience Act rules (scope, product class, five evidence points incl. SBOM). JSON and Markdown report with article references. Not legal advice.",
+      "kind": "github-action",
+      "platforms": [
+        {
+          "name": "GitHub Marketplace",
+          "url": "https://github.com/marketplace/actions/cra-check-eu-cyber-resilience-act-scope-and-evidence"
+        },
+        {
+          "name": "GitHub repository",
+          "url": "https://github.com/la-maschinerie/cra-check-action"
+        },
+        {
+          "name": "Polar",
+          "url": "https://buy.polar.sh/polar_cl_cJYmBZi9TSsNUs3E0rINdgnCoj7B4zZhFyL040PC9ci"
+        }
+      ],
+      "price": {
+        "amount": 9,
+        "currency": "USD",
+        "unit": "licence key with 25 checks",
+        "note": "One-time purchase via Polar. Alternative: own Apify token, 0.10 USD per run."
+      },
+      "status": "live",
+      "live_since": "2026-12-14",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/cra-check-action"
     }
   ]
 }
