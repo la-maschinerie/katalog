@@ -184,6 +184,10 @@
         {
           "name": "MCP endpoint (x402)",
           "url": "https://eu-check.la-maschinerie.de/mcp"
+        },
+        {
+          "name": "PaidMCP",
+          "url": "https://paidmcp.dev/mcp/eu-cra-precheck"
         }
       ],
       "price": {
