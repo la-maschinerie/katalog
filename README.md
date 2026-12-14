@@ -26,4 +26,5 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 | [EU Tender Signals (x402)](offers/vergabesignale) | live | 0.02 USDC per call |
 | [EU AI Act & GDPR LLM Router](offers/eu-ai-job-router) | live | $0.02 per decision |
 | [EU CRA Pre-Check (paid MCP)](offers/eu-cra-precheck) | live | 0.02 USDC per call |
+| [Viewport QA (MCP)](offers/viewport-qa) | live | $9 for 100 checks |
 

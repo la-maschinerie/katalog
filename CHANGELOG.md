@@ -2,6 +2,9 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-14
+- New offer: Viewport QA, an MCP server that checks a web page in four screen sizes. $9 for a licence key with 100 checks via Polar. Listed in the official MCP Registry as `de.la-maschinerie/viewport-qa`.
+
 ## 2026-12-13
 - New offer: EU Cyber Resilience Act (CRA) Pre-Check as a paid MCP server, 0.02 USDC per tool call over x402 on Base. Listing in the PaidMCP directory requested.
 

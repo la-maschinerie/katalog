@@ -8,7 +8,7 @@
     "contact": "social@la-maschinerie.de",
     "github": "https://github.com/la-maschinerie"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "offers": [
     {
       "id": "vier-formate-screenshot",
@@ -200,6 +200,36 @@
       "status": "live",
       "live_since": "2026-12-13",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/eu-cra-precheck"
+    },
+    {
+      "id": "viewport-qa",
+      "name": "Viewport QA: responsive screenshot check · MCP",
+      "summary": "MCP server for AI assistants: opens a public web page in four screen sizes (390x844, 768x1024, 1440x900, 1728x1117) and returns a screenshot link, a sideways-scroll flag and the HTTP status for each. Licence key with 100 checks; only successful checks are counted.",
+      "kind": "paid-endpoint",
+      "platforms": [
+        {
+          "name": "MCP endpoint",
+          "url": "https://viewport-qa.la-maschinerie.de/mcp"
+        },
+        {
+          "name": "Official MCP Registry",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/de.la-maschinerie%2Fviewport-qa/versions/latest",
+          "registry_name": "de.la-maschinerie/viewport-qa"
+        },
+        {
+          "name": "Polar",
+          "url": "https://buy.polar.sh/polar_cl_9ZjL3c36SQ88pYd5cImJ7d5RidT3yDWYipGjf3a9DWy"
+        }
+      ],
+      "price": {
+        "amount": 9,
+        "currency": "USD",
+        "unit": "licence key with 100 checks",
+        "note": "One-time purchase via Polar. Only successful checks are counted."
+      },
+      "status": "live",
+      "live_since": "2026-12-14",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/viewport-qa"
     }
   ]
 }
