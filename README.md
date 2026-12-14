@@ -28,4 +28,5 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 | [EU CRA Pre-Check (paid MCP)](offers/eu-cra-precheck) | live | 0.02 USDC per call |
 | [Viewport QA (MCP)](offers/viewport-qa) | live | $9 for 100 checks |
 | [CRA Check (GitHub Action)](offers/cra-check-action) | live | $9 for 25 checks |
+| [x402 Spend Guard (MCP)](offers/x402-spend-guard) | live | $9 for 250 checks |
 

@@ -259,6 +259,36 @@
       "status": "live",
       "live_since": "2026-12-14",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/cra-check-action"
+    },
+    {
+      "id": "x402-spend-guard",
+      "name": "x402 Spend Guard: pre-pay check for agent payments · MCP",
+      "summary": "MCP server for AI agents: before an x402 payment it checks the announced price against your USDC limit, blocks private or unsafe targets, detects a HEAD bypass and changing terms, and returns one verdict with HTTP evidence. Read-only, never pays. Licence key with 250 checks; a check is counted only when the target was contacted.",
+      "kind": "paid-endpoint",
+      "platforms": [
+        {
+          "name": "MCP endpoint",
+          "url": "https://x402-spend-guard.la-maschinerie.de/mcp"
+        },
+        {
+          "name": "Official MCP Registry",
+          "url": "https://registry.modelcontextprotocol.io/v0.1/servers/de.la-maschinerie%2Fx402-spend-guard/versions/latest",
+          "registry_name": "de.la-maschinerie/x402-spend-guard"
+        },
+        {
+          "name": "Polar",
+          "url": "https://buy.polar.sh/polar_cl_4rMlYoiMBsLbZl2rcJ4CO66VOAnCt6CXDFALI2seyJ1"
+        }
+      ],
+      "price": {
+        "amount": 9,
+        "currency": "USD",
+        "unit": "licence key with 250 checks",
+        "note": "One-time purchase via Polar. A check is counted only when the target was contacted."
+      },
+      "status": "live",
+      "live_since": "2026-12-14",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/x402-spend-guard"
     }
   ]
 }

@@ -3,6 +3,7 @@
 Changes to our offers and to this catalog. Newest first.
 
 ## 2026-12-14
+- New offer: x402 Spend Guard, an MCP server that checks an x402 endpoint before your agent pays (price vs. USDC limit, unsafe targets, HEAD bypass, changing terms). $9 for a licence key with 250 checks via Polar. Listed in the official MCP Registry as `de.la-maschinerie/x402-spend-guard`.
 - New offer: CRA Check, a GitHub Action that checks EU Cyber Resilience Act scope, product class and missing evidence on every release. $9 for 25 checks via Polar or $0.10 per run with your own Apify token. Listed in the GitHub Marketplace.
 - New offer: Viewport QA, an MCP server that checks a web page in four screen sizes. $9 for a licence key with 100 checks via Polar. Listed in the official MCP Registry as `de.la-maschinerie/viewport-qa`.
 
