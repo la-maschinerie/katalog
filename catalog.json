@@ -8,7 +8,7 @@
     "contact": "social@la-maschinerie.de",
     "github": "https://github.com/la-maschinerie"
   },
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "offers": [
     {
       "id": "vier-formate-screenshot",
@@ -289,6 +289,32 @@
       "status": "live",
       "live_since": "2026-12-14",
       "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/x402-spend-guard"
+    },
+    {
+      "id": "receipt-slip",
+      "name": "Receipt Slip and CRA Rule Check for AI agents (MPP)",
+      "summary": "Two deterministic checks in one HTTP service, paid per call over MPP. POST /slip returns exactly one status for an agent action: requested, refused, evidenced or unknown; it executes nothing. POST /check is a rule-based EU Cyber Resilience Act pre-check with a decision trace. Not legal advice.",
+      "kind": "paid-endpoint",
+      "platforms": [
+        {
+          "name": "MPP endpoint",
+          "url": "https://cra-check.la-maschinerie.de"
+        },
+        {
+          "name": "MPPScan",
+          "url": "https://www.mppscan.com/server/fba1373c412afebf4d1d9677afe57dfca0aa1b4b572ad83cad46d2688545cecb"
+        }
+      ],
+      "price": {
+        "amount": 0.01,
+        "currency": "USDC",
+        "unit": "call",
+        "network": "Tempo",
+        "protocol": "MPP"
+      },
+      "status": "live",
+      "live_since": "2026-12-15",
+      "details": "https://github.com/la-maschinerie/katalog/tree/main/offers/receipt-slip"
     }
   ]
 }

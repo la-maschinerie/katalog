@@ -2,6 +2,9 @@
 
 Changes to our offers and to this catalog. Newest first.
 
+## 2026-12-15
+- New offer: Receipt Slip and CRA Rule Check, one HTTP service for AI agents, 0.01 USDC per call over MPP on Tempo. Listed on MPPScan. The request to list it on mpp.dev is open ([PR #1388](https://github.com/tempoxyz/mpp/pull/1388)).
+
 ## 2026-12-14
 - New offer: x402 Spend Guard, an MCP server that checks an x402 endpoint before your agent pays (price vs. USDC limit, unsafe targets, HEAD bypass, changing terms). $9 for a licence key with 250 checks via Polar. Listed in the official MCP Registry as `de.la-maschinerie/x402-spend-guard`.
 - New offer: CRA Check, a GitHub Action that checks EU Cyber Resilience Act scope, product class and missing evidence on every release. $9 for 25 checks via Polar or $0.10 per run with your own Apify token. Listed in the GitHub Marketplace.

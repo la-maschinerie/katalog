@@ -29,4 +29,5 @@ Everything La Maschinerie offers, in one place: what each offer does, where to g
 | [Viewport QA (MCP)](offers/viewport-qa) | live | $9 for 100 checks |
 | [CRA Check (GitHub Action)](offers/cra-check-action) | live | $9 for 25 checks |
 | [x402 Spend Guard (MCP)](offers/x402-spend-guard) | live | $9 for 250 checks |
+| [Receipt Slip and CRA Rule Check (MPP)](offers/receipt-slip) | live | 0.01 USDC per call |
 
